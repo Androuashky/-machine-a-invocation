@@ -150,7 +150,15 @@ select:focus {
   line-height: 1.8;
 }
 
-/* ── DESKTOP — breakpoint 768px ── */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-16px); }
+}
+
+#logo {
+  animation: bounce 0.8s ease-in-out infinite;
+}
+
 
 @media (min-width: 768px) {
 

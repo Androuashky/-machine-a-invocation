@@ -1,0 +1,196 @@
+@font-face {
+    font-family: Antiqua;
+    src: url(/font/UncialAntiqua-Regular.ttf);
+}
+
+@font-face {
+    font-family: Crimsontext;
+    src: url(/font/CrimsonText-Regular.ttf);
+}
+
+/* ── BASE MOBILE ── */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.cache {
+  display: none;
+}
+
+body {
+  background-image: url(/images/mobile.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Crimsontext, serif;
+  color: #3b2a14;
+  padding: 1em;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+section {
+  border: solid 0.2em #b8935a;
+  border-radius: 0.3em;
+  padding: 1em;
+  background-color: #f5ead6;
+}
+
+section h1 {
+  font-family: Antiqua;
+  color: #6b3a12;
+  font-size: 1.3em;
+  text-align: center;
+  margin-bottom: 0.4em;
+}
+
+section hr {
+  border: none;
+  border-top: 0.06em solid #b8935a;
+  margin-bottom: 0.8em;
+}
+
+.question {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.bloc,
+.bloc2 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3em;
+}
+
+.bloc label,
+.bloc2 label {
+  font-family: Crimsontext;
+  color: #3b2a14;
+}
+
+.bloc input,
+select {
+  width: 100%;
+  padding: 0.5em 0.75em;
+  background: white;
+  border: 0.08em solid #ccc;
+  border-radius: 0.375em;
+  outline: none;
+  font-family: Antiqua;
+  color: #3b2a14;
+}
+
+.bloc input::placeholder {
+  color: rgba(122, 80, 32, 0.4);
+  font-style: italic;
+  font-family: Antiqua;
+}
+
+.bloc input:focus,
+select:focus {
+  border-color: #6b3a12;
+  box-shadow: 0 0 0 0.15em rgba(107, 58, 18, 0.15);
+}
+
+.question button,
+#invocbis {
+  width: 100%;
+  padding: 0.6em 1.2em;
+  background: #6b3a12;
+  border: 0.06em solid #4a2508;
+  border-radius: 0.375em;
+  outline: none;
+  cursor: pointer;
+  font-family: Antiqua;
+  color: white;
+  font-size: 0.75em;
+  letter-spacing: 0.05em;
+  transition: background 0.2s;
+}
+
+.question button:hover,
+#invocbis:hover {
+  background: #8a4f1a;
+  border-color: #6b3a12;
+}
+
+.question button:active,
+#invocbis:active {
+  transform: scale(0.98);
+}
+
+#apparition {
+  text-align: center;
+  padding: 1.5em 1em;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+}
+
+#apparition:not(.cache) {
+  display: flex;
+}
+
+#logo {
+  font-size: 3.5em;
+  display: block;
+}
+
+#message {
+  font-family: Crimsontext;
+  font-style: italic;
+  font-size: 1.1em;
+  color: #5a3010;
+  line-height: 1.8;
+}
+
+/* ── DESKTOP — breakpoint 768px ── */
+
+@media (min-width: 768px) {
+
+  body {
+    background-image: url(/images/desktop.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 2em;
+  }
+
+  section {
+    width: 580px;
+    padding: 1.5em;
+  }
+
+  section h1 {
+    font-size: 1.6em;
+  }
+
+  .question {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+  }
+
+  .question button {
+    grid-column: 1 / -1;
+  }
+
+  #logo {
+    font-size: 5em;
+  }
+
+  #message {
+    font-size: 1.3em;
+  }
+
+}

@@ -2,10 +2,40 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Document</title>
+    <title>Machine à invocation</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <section id="form">
+        <h1>La Machine à Invocation</h1>
+        <hr>
+        <form class="question">
+            <div class="bloc">
+            <label for="nom">Ton nom Grand(e) Chevalier(e) !</label>
+            <input type="text" placeholder="Excalibur" id="prenom">
+            </div>
+
+            <div class="bloc2">
+            <label> Choisis ta monture !</label>
+            <select id="creature">
+                <option>🐙 le Chat-Octo</option>
+                <option>🐉 le Dragon-Debug</option>
+                <option>🦄 la Licorne-CSS</option>
+                <option>🦊 le Renard-Refacto</option>
+            </select>
+            </div>
+
+            <button type="button" id="invoc"> Lancer l'invocation !</button>
+        </form>
+    </section>
+
+    <section id="apparition" class="cache">
+            <span id="logo"></span>
+            <p id="message"></p>
+            <button type="button" id="invocbis"> Nouvelle invocation !</button>
+
+    </section>
     
 <script src="script.js" defer></script>    
 </body>

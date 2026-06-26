@@ -167,8 +167,8 @@ select:focus {
   }
 
   section {
-    width: 580px;
-    padding: 1.5em;
+    width: 32em;
+    padding: 2em;
   }
 
   section h1 {
@@ -176,13 +176,17 @@ select:focus {
   }
 
   .question {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;      
+    flex-direction: column;
     gap: 1em;
   }
 
-  .question button {
-    grid-column: 1 / -1;
+  .bloc input, select {
+    width: 100%;
+  }
+
+  .question button , #invocbis {
+    width: 100%;
   }
 
   #logo {
